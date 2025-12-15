@@ -1,40 +1,179 @@
----
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
-template: splash # Remove or comment out this line to display the site sidebar on this page.
-hero:
-  tagline: Congrats on setting up a new Starlight project!
-  image:
-    file: ../../assets/houston.webp
-  actions:
-    - text: Example Guide
-      link: /guides/example/
-      icon: right-arrow
-    - text: Read the Starlight docs
-      link: https://starlight.astro.build
-      icon: external
-      variant: minimal
----
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ชื่อแอปของคุณ - ทำให้ชีวิตง่ายขึ้น</title>
+    <style>
+        /* CSS พื้นฐานเพื่อให้อ่านง่ายขึ้น (สามารถย้ายไปไฟล์ style.css ได้) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #007bff; /* สีหลักของแอป */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin-bottom: 5px;
+            font-size: 2.5em;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        #hero {
+            text-align: center;
+            padding: 50px 0;
+            background-color: white;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #28a745; /* สีสำหรับปุ่ม CTA */
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.2em;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #218838;
+        }
+        #features {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+        .feature-item {
+            background-color: white;
+            padding: 20px;
+            margin: 10px;
+            width: 30%;
+            min-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .feature-item h3 {
+            color: #007bff;
+        }
+        .screenshot {
+            text-align: center;
+            margin: 40px 0;
+        }
+        .screenshot img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            .feature-item {
+                width: 100%;
+            }
+            .container {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+<body>
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+    <header>
+        <div class="container">
+            <h1>✨ [ชื่อแอปของคุณ]</h1>
+            <p>ผู้ช่วยส่วนตัวที่ทำให้ชีวิตประจำวันของคุณง่ายและมีระเบียบยิ่งขึ้น!</p>
+        </div>
+    </header>
 
-## Next steps
+    <div class="container">
+        
+        <section id="hero">
+            <h2>จัดการทุกอย่างได้ในที่เดียว</h2>
+            <p>ไม่ว่าจะเป็นการวางแผนงาน, การติดตามค่าใช้จ่าย, การตั้งเตือน, หรือการจดบันทึก แอป [ชื่อแอปของคุณ] ช่วยคุณได้!</p>
+            
+            <a href="#download-links" class="cta-button">
+                🚀 ดาวน์โหลดฟรี! เริ่มต้นชีวิตที่ง่ายขึ้นวันนี้
+            </a>
+        </section>
 
-<CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
-	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
-	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
-	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
-	</Card>
-</CardGrid>
+        <hr>
+
+        <section id="features">
+            <h2>🔑 คุณสมบัติเด่น</h2>
+            
+            <div class="feature-item">
+                <h3>🗓️ วางแผนและจัดการงาน</h3>
+                <p>สร้างรายการสิ่งที่ต้องทำ (To-do list) ตั้งกำหนดเวลา และรับการแจ้งเตือน เพื่อให้คุณไม่พลาดทุกกิจกรรมสำคัญ</p>
+            </div>
+            
+            <div class="feature-item">
+                <h3>💰 ติดตามการเงินส่วนตัว</h3>
+                <p>บันทึกรายรับ-รายจ่ายรายวัน พร้อมสรุปภาพรวมทางการเงินในรูปแบบกราฟที่เข้าใจง่าย</p>
+            </div>
+
+            <div class="feature-item">
+                <h3>📝 จดบันทึกและไอเดีย</h3>
+                <p>บันทึกข้อความ รูปภาพ หรือเสียงได้อย่างรวดเร็ว จัดหมวดหมู่ความคิดของคุณให้เป็นระเบียบ</p>
+            </div>
+            
+            </section>
+
+        <hr>
+
+        <section class="screenshot">
+            <h2>📱 ดูแอปของเราทำงาน</h2>
+            <p>นี่คือตัวอย่างหน้าตาที่เรียบง่ายและใช้งานง่ายของแอป [ชื่อแอปของคุณ]</p>
+            </section>
+
+        <hr>
+
+        <section id="download-links" style="text-align: center; padding: 30px 0; background-color: #e9f7fe; border-radius: 8px;">
+            <h2>โหลดเลย! ชีวิตที่ดีกว่ารอคุณอยู่</h2>
+            <p>แอป [ชื่อแอปของคุณ] พร้อมให้ดาวน์โหลดบนระบบปฏิบัติการที่คุณใช้</p>
+            
+            <div style="margin: 20px;">
+                <a href="#" class="cta-button" style="background-color: #007bff;">
+                    ⬇️ ดาวน์โหลดบน App Store
+                </a>
+                
+                <a href="#" class="cta-button" style="background-color: #f9c74f; margin-left: 20px;">
+                    ▶️ ดาวน์โหลดบน Google Play
+                </a>
+            </div>
+            <p style="font-size: 0.9em;">ใช้งานได้ฟรี! (มีตัวเลือกการสมัครสมาชิกแบบพรีเมียม)</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 [ชื่อบริษัท/ผู้พัฒนาของคุณ]. สงวนลิขสิทธิ์</p>
+        <p><a href="#" style="color: #ccc;">นโยบายความเป็นส่วนตัว</a> | <a href="#" style="color: #ccc;">ติดต่อเรา</a></p>
+    </footer>
+
+</body>
+</html>
